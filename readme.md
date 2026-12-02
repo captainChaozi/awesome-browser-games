@@ -14,6 +14,7 @@ All you need is a browser. Just click and play these games without any distracti
 
 - [2 Minute Drill](https://2mindrillgame.org/) - `Sports` `Strategy` `Daily` - Take over a real NFL ending: call plays and manage the clock.
 - [Arrow Puzzle](https://arrowpuzzle.app/) - `Puzzle` `Logic` `Casual` - Trace curved paths and clear every arrow in the right order.
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) - `Puzzle` `Physics` `Daily` - Railway bridge sim: 60 levels, stress replay, sandbox, editor.
 - [Continuum](https://www.scalargame.com/continuum) - `Puzzle` `Estimation` `Daily` - Drag countries into place on a hidden scale like population or area.
 - [DailyPlay Sudoku](https://dailyplay.com/play/sudoku) - `Puzzle` `Logic` `Daily` - Classic 9x9 Sudoku with one new grid a day, the same for everyone.
 - [FTL: Faster Than Light (Demo)](https://www.humblebundle.com/play/asmjs/ftl_asm_demo/demo) - `Roguelite` `Real-Time` - Adventure in a galaxy filled with glory and bitter defeat.
@@ -31,8 +32,11 @@ All you need is a browser. Just click and play these games without any distracti
 - [Rarest Answer](https://rarestanswer.com/?ref=awesome-browser-games) - `Trivia` `Daily` - Name the correct answer nobody else gives; rarer answers score more.
 - [Saltwind](https://goblinarcade.com/play/saltwind) - `Trading` `Strategy` `Simulation` - Sail between ports: buy low, sell high and refit your ship.
 - [Scalar](https://www.scalargame.com/scalar) - `Puzzle` `Geography` `Daily` - Deduce the mystery country from distance, area and population clues.
+- [Scarecrow Smasher](https://antgames.ai/play/scarecrow-smasher/) - `Action` `Arcade` `Roguelite` - Move-only arena brawler with swinging iron ball, 26 cards, 10 nights.
+- [Star Against the Dark](https://antgames.ai/play/star-against-the-dark/) - `Action` `Roguelite` `Daily` - Space survivor-like: whip orbiting worlds, alignment beams, 5 epochs.
 - [Tectonic](https://www.scalargame.com/tectonic) - `Puzzle` `Geography` `Daily` - Place each country beside its neighbours to build a 3D globe.
 - [Thornreach](https://goblinarcade.com/play/thornreach) - `Strategy` `Real-Time` `Medieval` - Rise from landless knight to ruler: recruit, battle and siege.
+- [Warship Workshop](https://antgames.ai/play/warship-workshop/) - `Strategy` `3D` `Auto-Battler` - 3D warship builder: 289 parts, 30 hulls, 1,000-place ladder.
 - [Whenabouts](https://www.scalargame.com/whenabouts) - `Trivia` `History` `Daily` - Place five historical events on the year you think each happened.
 - [WordleLike](https://wordlelike.com/) - `Puzzle` `Word` `Casual` - Daily games: Wordle, Word Hurdle, Mini Crossword, Word Search, Anagram.
 
